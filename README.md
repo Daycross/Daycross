@@ -1,34 +1,28 @@
-## Eae meu nome é Lucas Sapucaia, programador Front-End 👋
+## Hi, I'm Lucas Sapucaia 👋
+
+Head of Development & Tech Lead at [SÉRIE//A](https://github.com/seriedesign), an e-commerce agency in São Paulo, Brazil.
+
+- I build and lead storefront work on VTEX IO, FastStore, Shopify, Wake, Nuvemshop and Tray
+- Focus: store builds, replatforming, web performance and AI-assisted engineering
+- I built and maintain my team's internal AI kit: Claude Code skills and agents for seven platforms
+- Stack: React, TypeScript, Next.js, Node.js, GraphQL
+- Most of my work lives in private client repositories. Here you will find small public tools for VTEX and the commit conventions I set up for my team
 
 <div align="center">
-  <a href="https://github.com/Daycross">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Daycross&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daycross&layout=compact&langs_count=7&theme=dracula"/>
+  <img alt="JavaScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
+  <img alt="TypeScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
+  <img alt="React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
+  <img alt="Node.js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
+  <img alt="HTML5" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
+  <img alt="CSS3" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
 </div>
 
-<div style="display: felx" align="center"><br>
-  <img align="center" alt="Sapuca-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Sapuca-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Sapuca-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Sapuca-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Sapuca-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
+<div align="center"><br>
+  <a href="https://www.linkedin.com/in/lucas-sapucaia-de-lima/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:dev.sapucaia@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://www.instagram.com/eu.sapucaia/" target="_blank"><img alt="Instagram" src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
 </div>
-  
-  ##
-  
-  <div> 
-    <a href="https://www.instagram.com/eu.sapucaia/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-   <a href="https://api.whatsapp.com/send?phone=5511989915105&text=Oi, vim pelo seu perfil no GitHub" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" target="_blank"></a> 
-    <a href = "mailto:dev.sapucaia@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-    <a href="https://www.linkedin.com/in/lucas-sapucaia-de-lima-3837041a0/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  </div>
-  
- <!--- ![snake gif](https://github.com/Daycross/Daycross/blob/output/github-contribution-grid-snake.svg) -->
 
-  ![Snake animation](https://raw.githubusercontent.com/Daycross/Daycross/output/github-contribution-grid-snake-dark.svg)
-  
+<br>
 
-- 🔭 I’m currently working with Front-End
-- 🌱 I’m currently learning Typescript, Gatsby, VTEX.IO
-- 📫 How to reach me: dev.sapucaia@gmail.com
-
+![Snake animation](https://raw.githubusercontent.com/Daycross/Daycross/output/github-contribution-grid-snake-dark.svg)
